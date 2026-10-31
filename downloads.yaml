@@ -1,5 +1,6 @@
 payload:
   - dl.google.com
+  - maven.google.com
   - storage.googleapis.com
   - +.run.app
   - +.gradle.org
