@@ -1,16 +1,31 @@
 payload:
+  # Google / Android / Cloud 下载与大文件分发
   - dl.google.com
   - maven.google.com
   - storage.googleapis.com
+  - +.gvt1.com
+  - +.gvt2.com
   - +.run.app
+
+  # GitHub Release / 大文件下载
+  - objects.githubusercontent.com
+  - release-assets.githubusercontent.com
+
+  # Java / Maven / Gradle 仓库
   - +.gradle.org
   - +.maven.org
   - +.apache.org
   - +.jitpack.io
   - +.sonatype.com
   - +.mvnrepository.com
-  - +.jetbrains.com
+
+  # Docker 镜像仓库
+  - +.docker.io
+
+  # JetBrains / Navicat 下载与插件
+  - download.jetbrains.com
+  - download-cdn.jetbrains.com
+  - plugins.jetbrains.com
   - +.jetbrains.cloud
-  - +.jetbrains.ai
   - +.intellij.net
   - +.navicat.com

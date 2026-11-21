@@ -1,40 +1,28 @@
 payload:
   # ===== Gemini 服务与 AGY CLI =====
   - gemini.google
-  - gemini.google.com
-  - generativelanguage.googleapis.com
-  - daily-cloudcode-pa.googleapis.com
-  - aistudio.google.com
-  - antigravity.google
-  - antigravity-unleash.goog
-  - aiplatform.googleapis.com
-  - ai.google.dev
   - +.ai.google.dev
   - +.generativeai.google
+  - antigravity.google
+  - antigravity-unleash.goog
 
-  # ===== Google 基础依赖与分析 =====
+  # ===== Google 基础依赖与服务 =====
   - dns.google
-  - play.googleapis.com
   - +.nel.goog
+  - +.google.com
   - +.googleapis.com
-  - +.apis.google.com
+  - +.gstatic.com
   - +.withgoogle.com
   - +.googletagmanager.com
   - +.googleusercontent.com
   - +.usercontent.goog
-  - +.accounts.google.com
-  - +.myaccount.google.com
+  - +.ggpht.com
+  - +.gmail.com
+  - +.firebaseio.com
 
-  # ===== Google 核心搜索与日常服务 =====
-  - +.google.com
+  # ===== Google 区域域名 =====
   - +.google.com.hk
   - +.google.co.jp
   - +.google.com.sg
   - +.google.co.kr
   - +.google.co.uk
-  - +.gmail.com
-  - +.translate.google.com
-  - +.translate.googleapis.com
-  - +.ggpht.com
-  - +.cloud.google.com
-  - +.firebaseio.com

@@ -1,14 +1,10 @@
 payload:
-
-  - +.gstatic.com
-  - +.fonts.googleapis.com
-  - +.fonts.gstatic.com
-  - +.themes.googleusercontent.com
   - +.android.com
   - +.recaptcha.net
 
   - +.esm.sh
   - +.odoo.com
+  - +.jetbrains.ai
 
   - +.schemastore.org
   - cloudflare-dns.com
@@ -19,8 +15,6 @@ payload:
 
   - +.docker.com
 
-  - +.gvt1.com
-  - +.gvt2.com
   - +.static.microsoft
   - +.digicert.com
   - +.comodoca.com
