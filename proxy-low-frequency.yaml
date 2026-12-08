@@ -2,19 +2,14 @@ payload:
   - +.android.com
   - +.recaptcha.net
 
-  - +.esm.sh
   - +.odoo.com
 
-  - +.schemastore.org
   - cloudflare-dns.com
 
   - +.v2ex.com
   - +.v2ex.pro
   - +.vultr.com
 
-  - +.docker.com
-
-  - +.static.microsoft
   - +.digicert.com
   - +.comodoca.com
   - +.usertrust.com

@@ -11,12 +11,8 @@ payload:
   - +.nel.goog
   - +.google.com
   - +.googleapis.com
-  - +.gstatic.com
   - +.withgoogle.com
   - +.googletagmanager.com
-  - +.googleusercontent.com
-  - +.usercontent.goog
-  - +.ggpht.com
   - +.gmail.com
   - +.firebaseio.com
 

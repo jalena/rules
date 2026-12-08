@@ -1,18 +1,24 @@
 payload:
-  # Google / Android / Cloud 下载与大文件分发
+  # ===== Google / Android / Cloud 下载与静态资源 =====
   - dl.google.com
   - maven.google.com
   - storage.googleapis.com
+  - +.gstatic.com
+  - +.googleusercontent.com
+  - +.usercontent.goog
+  - +.ggpht.com
   - +.gvt1.com
   - +.gvt2.com
   - +.gvt3.com
   - +.run.app
 
-  # GitHub Release / 大文件下载
+  # ===== GitHub Release / Raw / 静态资源 =====
   - objects.githubusercontent.com
   - release-assets.githubusercontent.com
+  - raw.githubusercontent.com
+  - codeload.github.com
 
-  # Java / Maven / Gradle 仓库
+  # ===== Java / Maven / Gradle 仓库 =====
   - +.gradle.org
   - +.maven.org
   - +.apache.org
@@ -20,13 +26,47 @@ payload:
   - +.sonatype.com
   - +.mvnrepository.com
 
-  # Docker 镜像仓库
-  - +.docker.io
+  # ===== 前端 / Node / 通用 CDN 资源 =====
+  - +.npmjs.org
+  - +.npmjs.com
+  - +.yarnpkg.com
+  - +.unpkg.com
+  - +.esm.sh
+  - +.jsdelivr.net
+  - cdnjs.cloudflare.com
+  - +.gravatar.com
+  - +.schemastore.org
 
-  # JetBrains / Navicat 下载与插件
+  # ===== Python / Rust / Dart / Go / Ruby / .NET 仓库 =====
+  - +.pypi.org
+  - +.pythonhosted.org
+  - +.crates.io
+  - +.pub.dev
+  - +.nuget.org
+  - +.rubygems.org
+  - proxy.golang.org
+
+  # ===== 容器镜像仓库 =====
+  - +.docker.io
+  - +.docker.com
+  - ghcr.io
+  - gcr.io
+  - +.gcr.io
+  - quay.io
+  - registry.k8s.io
+
+  # ===== JetBrains / Navicat / Microsoft / Homebrew 资源 =====
   - download.jetbrains.com
   - download-cdn.jetbrains.com
   - plugins.jetbrains.com
   - +.jetbrains.cloud
   - +.intellij.net
   - +.navicat.com
+  - +.static.microsoft
+  - +.brew.sh
+
+  # ===== Linux 发行版与开源软件镜像 =====
+  - +.ubuntu.com
+  - +.debian.org
+  - +.sourceforge.net
+  - +.archive.org
