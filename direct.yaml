@@ -1,3 +1,4 @@
 payload:
   - DOMAIN-SUFFIX,youvigo.com
   - DOMAIN-SUFFIX,bcsytv.com
+  - DOMAIN,edge.microsoft.com
