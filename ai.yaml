@@ -1,25 +1,25 @@
 payload:
   # ===== OpenAI / ChatGPT 补充 =====
-  - +.chatgpt.com
+  - DOMAIN-SUFFIX,chatgpt.com
 
   # ===== Anthropic / Claude 补充 =====
-  - +.claude.ai
-  - +.claude.com
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claude.com
 
   # ===== xAI / Grok =====
-  - +.grok.com
-  - +.x.ai
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,x.ai
 
   # ===== AI 编程与效率工具 =====
-  - +.cursor.sh
-  - +.cursor.com
-  - +.cursorapi.com
-  - +.jetbrains.ai
-  - +.agentclientprotocol.com
-  - copilot.microsoft.com
+  - DOMAIN-SUFFIX,cursor.sh
+  - DOMAIN-SUFFIX,cursor.com
+  - DOMAIN-SUFFIX,cursorapi.com
+  - DOMAIN-SUFFIX,jetbrains.ai
+  - DOMAIN-SUFFIX,agentclientprotocol.com
+  - DOMAIN,copilot.microsoft.com
 
   # ===== 其他常用 AI 服务 =====
-  - +.perplexity.ai
-  - +.poe.com
-  - +.huggingface.co
-  - +.hf.co
+  - DOMAIN-SUFFIX,perplexity.ai
+  - DOMAIN-SUFFIX,poe.com
+  - DOMAIN-SUFFIX,huggingface.co
+  - DOMAIN-SUFFIX,hf.co

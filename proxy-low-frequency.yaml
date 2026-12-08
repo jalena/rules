@@ -1,46 +1,43 @@
 payload:
   # ===== Google 静态常用资源 =====
-  - +.gstatic.com
-  - +.googleusercontent.com
-  - +.usercontent.goog
-  - +.ggpht.com
-  - fonts.googleapis.com
-  - lh3.google.com
-  - lh4.google.com
-  - lh5.google.com
-  - lh6.google.com
+  - DOMAIN-SUFFIX,gstatic.com
+  - DOMAIN-SUFFIX,googleusercontent.com
+  - DOMAIN-SUFFIX,usercontent.goog
+  - DOMAIN-SUFFIX,ggpht.com
+  - DOMAIN,fonts.googleapis.com
+  - DOMAIN-REGEX,^lh[0-9]+\.google\.com$
 
   # ===== GitHub 页面与头像静态资源 =====
-  - github.githubassets.com
-  - avatars.githubusercontent.com
-  - camo.githubusercontent.com
-  - user-images.githubusercontent.com
-  - private-user-images.githubusercontent.com
-  - gist.githubusercontent.com
+  - DOMAIN,github.githubassets.com
+  - DOMAIN,avatars.githubusercontent.com
+  - DOMAIN,camo.githubusercontent.com
+  - DOMAIN,user-images.githubusercontent.com
+  - DOMAIN,private-user-images.githubusercontent.com
+  - DOMAIN,gist.githubusercontent.com
 
   # ===== AI 前端静态资源 =====
-  - +.oaistatic.com
-  - +.oaiusercontent.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaiusercontent.com
 
   # ===== 前端通用静态 CDN / 图标 / Schema =====
-  - +.esm.sh
-  - +.unpkg.com
-  - +.jsdelivr.net
-  - cdnjs.cloudflare.com
-  - +.gravatar.com
-  - +.schemastore.org
-  - +.static.microsoft
+  - DOMAIN-SUFFIX,esm.sh
+  - DOMAIN-SUFFIX,unpkg.com
+  - DOMAIN-SUFFIX,jsdelivr.net
+  - DOMAIN,cdnjs.cloudflare.com
+  - DOMAIN-SUFFIX,gravatar.com
+  - DOMAIN-SUFFIX,schemastore.org
+  - DOMAIN-SUFFIX,static.microsoft
 
   # ===== 低频常用工具与官网 =====
-  - +.android.com
-  - +.recaptcha.net
-  - +.odoo.com
-  - cloudflare-dns.com
-  - +.v2ex.com
-  - +.v2ex.pro
-  - +.vultr.com
-  - +.docker.com
-  - +.digicert.com
-  - +.comodoca.com
-  - +.usertrust.com
-  - +.proxifier.com
+  - DOMAIN-SUFFIX,android.com
+  - DOMAIN-SUFFIX,recaptcha.net
+  - DOMAIN-SUFFIX,odoo.com
+  - DOMAIN,cloudflare-dns.com
+  - DOMAIN-SUFFIX,v2ex.com
+  - DOMAIN-SUFFIX,v2ex.pro
+  - DOMAIN-SUFFIX,vultr.com
+  - DOMAIN-SUFFIX,docker.com
+  - DOMAIN-SUFFIX,digicert.com
+  - DOMAIN-SUFFIX,comodoca.com
+  - DOMAIN-SUFFIX,usertrust.com
+  - DOMAIN-SUFFIX,proxifier.com

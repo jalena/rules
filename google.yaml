@@ -1,24 +1,24 @@
 payload:
   # ===== Gemini 服务与 AGY CLI =====
-  - gemini.google
-  - +.ai.google.dev
-  - +.generativeai.google
-  - antigravity.google
-  - antigravity-unleash.goog
+  - DOMAIN,gemini.google
+  - DOMAIN-SUFFIX,ai.google.dev
+  - DOMAIN-SUFFIX,generativeai.google
+  - DOMAIN,antigravity.google
+  - DOMAIN,antigravity-unleash.goog
 
   # ===== Google 基础依赖与服务 =====
-  - dns.google
-  - +.nel.goog
-  - +.google.com
-  - +.googleapis.com
-  - +.withgoogle.com
-  - +.googletagmanager.com
-  - +.gmail.com
-  - +.firebaseio.com
+  - DOMAIN,dns.google
+  - DOMAIN-SUFFIX,nel.goog
+  - DOMAIN-SUFFIX,google.com
+  - DOMAIN-SUFFIX,googleapis.com
+  - DOMAIN-SUFFIX,withgoogle.com
+  - DOMAIN-SUFFIX,googletagmanager.com
+  - DOMAIN-SUFFIX,gmail.com
+  - DOMAIN-SUFFIX,firebaseio.com
 
   # ===== Google 区域域名 =====
-  - +.google.com.hk
-  - +.google.co.jp
-  - +.google.com.sg
-  - +.google.co.kr
-  - +.google.co.uk
+  - DOMAIN-SUFFIX,google.com.hk
+  - DOMAIN-SUFFIX,google.co.jp
+  - DOMAIN-SUFFIX,google.com.sg
+  - DOMAIN-SUFFIX,google.co.kr
+  - DOMAIN-SUFFIX,google.co.uk

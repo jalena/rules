@@ -1,72 +1,72 @@
 payload:
   # ===== Google / Android / Cloud 大文件下载 =====
-  - dl.google.com
-  - maven.google.com
-  - storage.googleapis.com
-  - android.googleapis.com
-  - firebasestorage.googleapis.com
-  - +.gvt1.com
-  - +.gvt2.com
-  - +.gvt3.com
-  - +.run.app
+  - DOMAIN,dl.google.com
+  - DOMAIN,maven.google.com
+  - DOMAIN,storage.googleapis.com
+  - DOMAIN,android.googleapis.com
+  - DOMAIN,firebasestorage.googleapis.com
+  - DOMAIN-SUFFIX,gvt1.com
+  - DOMAIN-SUFFIX,gvt2.com
+  - DOMAIN-SUFFIX,gvt3.com
+  - DOMAIN-SUFFIX,run.app
 
   # ===== GitHub Release / Raw / 源码包下载 =====
-  - objects.githubusercontent.com
-  - release-assets.githubusercontent.com
-  - raw.githubusercontent.com
-  - codeload.github.com
+  - DOMAIN,objects.githubusercontent.com
+  - DOMAIN,release-assets.githubusercontent.com
+  - DOMAIN,raw.githubusercontent.com
+  - DOMAIN,codeload.github.com
 
   # ===== AI 模型权重与大文件下载 =====
-  - cdn-lfs.huggingface.co
-  - cdn-lfs-us-1.huggingface.co
-  - cas-bridge.xethub.hf.co
+  - DOMAIN,cdn-lfs.huggingface.co
+  - DOMAIN,cdn-lfs-us-1.huggingface.co
+  - DOMAIN,cas-bridge.xethub.hf.co
 
   # ===== Java / Maven / Gradle 仓库 =====
-  - +.gradle.org
-  - +.maven.org
-  - +.apache.org
-  - +.jitpack.io
-  - +.sonatype.com
-  - +.mvnrepository.com
+  - DOMAIN-SUFFIX,gradle.org
+  - DOMAIN-SUFFIX,maven.org
+  - DOMAIN-SUFFIX,apache.org
+  - DOMAIN-SUFFIX,jitpack.io
+  - DOMAIN-SUFFIX,sonatype.com
+  - DOMAIN-SUFFIX,mvnrepository.com
 
   # ===== 前端 / Python / Rust / Dart / Go / Ruby / .NET 包仓库 =====
-  - +.npmjs.org
-  - +.npmjs.com
-  - +.yarnpkg.com
-  - +.pypi.org
-  - +.pythonhosted.org
-  - +.crates.io
-  - +.pub.dev
-  - +.nuget.org
-  - +.rubygems.org
-  - proxy.golang.org
+  - DOMAIN-SUFFIX,npmjs.org
+  - DOMAIN-SUFFIX,npmjs.com
+  - DOMAIN-SUFFIX,yarnpkg.com
+  - DOMAIN-SUFFIX,pypi.org
+  - DOMAIN-SUFFIX,pythonhosted.org
+  - DOMAIN-SUFFIX,crates.io
+  - DOMAIN-SUFFIX,pub.dev
+  - DOMAIN-SUFFIX,nuget.org
+  - DOMAIN-SUFFIX,rubygems.org
+  - DOMAIN,proxy.golang.org
 
   # ===== 容器镜像仓库 =====
-  - +.docker.io
-  - ghcr.io
-  - gcr.io
-  - +.gcr.io
-  - quay.io
-  - registry.k8s.io
+  - DOMAIN-SUFFIX,docker.io
+  - DOMAIN,ghcr.io
+  - DOMAIN,gcr.io
+  - DOMAIN-SUFFIX,gcr.io
+  - DOMAIN,quay.io
+  - DOMAIN,registry.k8s.io
 
   # ===== IDE / 编辑器 / 软件安装包与插件下载 =====
-  - download.jetbrains.com
-  - download-cdn.jetbrains.com
-  - plugins.jetbrains.com
-  - +.jetbrains.cloud
-  - +.intellij.net
-  - marketplace.visualstudio.com
-  - +.vsassets.io
-  - +.vscode-cdn.net
-  - update.code.visualstudio.com
-  - +.navicat.com
-  - +.brew.sh
+  - DOMAIN,download.jetbrains.com
+  - DOMAIN,download-cdn.jetbrains.com
+  - DOMAIN,plugins.jetbrains.com
+  - DOMAIN-SUFFIX,jetbrains.cloud
+  - DOMAIN-SUFFIX,intellij.net
+  - DOMAIN,marketplace.visualstudio.com
+  - DOMAIN-SUFFIX,vsassets.io
+  - DOMAIN-SUFFIX,vscode-cdn.net
+  - DOMAIN,update.code.visualstudio.com
+  - DOMAIN-SUFFIX,navicat.com
+  - DOMAIN-SUFFIX,brew.sh
 
   # ===== Linux 发行版、对象存储与开源镜像 =====
-  - dl-cdn.alpinelinux.org
-  - +.ubuntu.com
-  - +.debian.org
-  - +.sourceforge.net
-  - +.archive.org
-  - +.r2.dev
-  - +.cloudflarestorage.com
+  - DOMAIN,dl-cdn.alpinelinux.org
+  - DOMAIN-SUFFIX,ubuntu.com
+  - DOMAIN-SUFFIX,debian.org
+  - DOMAIN-SUFFIX,sourceforge.net
+  - DOMAIN-SUFFIX,archive.org
+  - DOMAIN-SUFFIX,r2.dev
+  - DOMAIN-SUFFIX,cloudflarestorage.com
