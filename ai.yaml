@@ -1,8 +1,6 @@
 payload:
   # ===== OpenAI / ChatGPT 补充 =====
   - +.chatgpt.com
-  - +.oaistatic.com
-  - +.oaiusercontent.com
 
   # ===== Anthropic / Claude 补充 =====
   - +.claude.ai

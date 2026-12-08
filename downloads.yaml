@@ -3,6 +3,13 @@ payload:
   - dl.google.com
   - maven.google.com
   - storage.googleapis.com
+  - android.googleapis.com
+  - firebasestorage.googleapis.com
+  - fonts.googleapis.com
+  - lh3.google.com
+  - lh4.google.com
+  - lh5.google.com
+  - lh6.google.com
   - +.gstatic.com
   - +.googleusercontent.com
   - +.usercontent.goog
@@ -12,11 +19,17 @@ payload:
   - +.gvt3.com
   - +.run.app
 
-  # ===== GitHub Release / Raw / 静态资源 =====
-  - objects.githubusercontent.com
-  - release-assets.githubusercontent.com
-  - raw.githubusercontent.com
+  # ===== GitHub 静态资源与 Release / Raw =====
+  - +.githubusercontent.com
+  - github.githubassets.com
   - codeload.github.com
+
+  # ===== AI 静态资源与模型大文件下载 =====
+  - +.oaistatic.com
+  - +.oaiusercontent.com
+  - cdn-lfs.huggingface.co
+  - cdn-lfs-us-1.huggingface.co
+  - cas-bridge.xethub.hf.co
 
   # ===== Java / Maven / Gradle 仓库 =====
   - +.gradle.org
@@ -26,7 +39,7 @@ payload:
   - +.sonatype.com
   - +.mvnrepository.com
 
-  # ===== 前端 / Node / 通用 CDN 资源 =====
+  # ===== 前端 / Node / 通用 CDN 与对象存储 =====
   - +.npmjs.org
   - +.npmjs.com
   - +.yarnpkg.com
@@ -36,6 +49,8 @@ payload:
   - cdnjs.cloudflare.com
   - +.gravatar.com
   - +.schemastore.org
+  - +.r2.dev
+  - +.cloudflarestorage.com
 
   # ===== Python / Rust / Dart / Go / Ruby / .NET 仓库 =====
   - +.pypi.org
@@ -55,17 +70,22 @@ payload:
   - quay.io
   - registry.k8s.io
 
-  # ===== JetBrains / Navicat / Microsoft / Homebrew 资源 =====
+  # ===== IDE / 编辑器插件与安装包 =====
   - download.jetbrains.com
   - download-cdn.jetbrains.com
   - plugins.jetbrains.com
   - +.jetbrains.cloud
   - +.intellij.net
+  - marketplace.visualstudio.com
+  - +.vsassets.io
+  - +.vscode-cdn.net
+  - update.code.visualstudio.com
   - +.navicat.com
   - +.static.microsoft
   - +.brew.sh
 
   # ===== Linux 发行版与开源软件镜像 =====
+  - dl-cdn.alpinelinux.org
   - +.ubuntu.com
   - +.debian.org
   - +.sourceforge.net
