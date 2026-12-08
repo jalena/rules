@@ -4,7 +4,6 @@ payload:
 
   - +.esm.sh
   - +.odoo.com
-  - +.jetbrains.ai
 
   - +.schemastore.org
   - cloudflare-dns.com
@@ -20,4 +19,3 @@ payload:
   - +.comodoca.com
   - +.usertrust.com
   - +.proxifier.com
-  - +.agentclientprotocol.com

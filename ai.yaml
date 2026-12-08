@@ -1,0 +1,27 @@
+payload:
+  # ===== OpenAI / ChatGPT 补充 =====
+  - +.chatgpt.com
+  - +.oaistatic.com
+  - +.oaiusercontent.com
+
+  # ===== Anthropic / Claude 补充 =====
+  - +.claude.ai
+  - +.claude.com
+
+  # ===== xAI / Grok =====
+  - +.grok.com
+  - +.x.ai
+
+  # ===== AI 编程与效率工具 =====
+  - +.cursor.sh
+  - +.cursor.com
+  - +.cursorapi.com
+  - +.jetbrains.ai
+  - +.agentclientprotocol.com
+  - copilot.microsoft.com
+
+  # ===== 其他常用 AI 服务 =====
+  - +.perplexity.ai
+  - +.poe.com
+  - +.huggingface.co
+  - +.hf.co
