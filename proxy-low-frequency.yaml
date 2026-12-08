@@ -35,6 +35,7 @@ payload:
   - DOMAIN,cloudflare-dns.com
   - DOMAIN-SUFFIX,v2ex.com
   - DOMAIN-SUFFIX,v2ex.pro
+  - DOMAIN-SUFFIX,v2core.com
   - DOMAIN-SUFFIX,vultr.com
   - DOMAIN-SUFFIX,docker.com
   - DOMAIN-SUFFIX,digicert.com
