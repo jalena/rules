@@ -1,15 +1,45 @@
 payload:
+  # ===== Google 静态常用资源 =====
+  - +.gstatic.com
+  - +.googleusercontent.com
+  - +.usercontent.goog
+  - +.ggpht.com
+  - fonts.googleapis.com
+  - lh3.google.com
+  - lh4.google.com
+  - lh5.google.com
+  - lh6.google.com
+
+  # ===== GitHub 页面与头像静态资源 =====
+  - github.githubassets.com
+  - avatars.githubusercontent.com
+  - camo.githubusercontent.com
+  - user-images.githubusercontent.com
+  - private-user-images.githubusercontent.com
+  - gist.githubusercontent.com
+
+  # ===== AI 前端静态资源 =====
+  - +.oaistatic.com
+  - +.oaiusercontent.com
+
+  # ===== 前端通用静态 CDN / 图标 / Schema =====
+  - +.esm.sh
+  - +.unpkg.com
+  - +.jsdelivr.net
+  - cdnjs.cloudflare.com
+  - +.gravatar.com
+  - +.schemastore.org
+  - +.static.microsoft
+
+  # ===== 低频常用工具与官网 =====
   - +.android.com
   - +.recaptcha.net
-
   - +.odoo.com
-
   - cloudflare-dns.com
-
   - +.v2ex.com
   - +.v2ex.pro
   - +.vultr.com
-
+  - +.docker.com
   - +.digicert.com
   - +.comodoca.com
   - +.usertrust.com

@@ -1,32 +1,22 @@
 payload:
-  # ===== Google / Android / Cloud 下载与静态资源 =====
+  # ===== Google / Android / Cloud 大文件下载 =====
   - dl.google.com
   - maven.google.com
   - storage.googleapis.com
   - android.googleapis.com
   - firebasestorage.googleapis.com
-  - fonts.googleapis.com
-  - lh3.google.com
-  - lh4.google.com
-  - lh5.google.com
-  - lh6.google.com
-  - +.gstatic.com
-  - +.googleusercontent.com
-  - +.usercontent.goog
-  - +.ggpht.com
   - +.gvt1.com
   - +.gvt2.com
   - +.gvt3.com
   - +.run.app
 
-  # ===== GitHub 静态资源与 Release / Raw =====
-  - +.githubusercontent.com
-  - github.githubassets.com
+  # ===== GitHub Release / Raw / 源码包下载 =====
+  - objects.githubusercontent.com
+  - release-assets.githubusercontent.com
+  - raw.githubusercontent.com
   - codeload.github.com
 
-  # ===== AI 静态资源与模型大文件下载 =====
-  - +.oaistatic.com
-  - +.oaiusercontent.com
+  # ===== AI 模型权重与大文件下载 =====
   - cdn-lfs.huggingface.co
   - cdn-lfs-us-1.huggingface.co
   - cas-bridge.xethub.hf.co
@@ -39,20 +29,10 @@ payload:
   - +.sonatype.com
   - +.mvnrepository.com
 
-  # ===== 前端 / Node / 通用 CDN 与对象存储 =====
+  # ===== 前端 / Python / Rust / Dart / Go / Ruby / .NET 包仓库 =====
   - +.npmjs.org
   - +.npmjs.com
   - +.yarnpkg.com
-  - +.unpkg.com
-  - +.esm.sh
-  - +.jsdelivr.net
-  - cdnjs.cloudflare.com
-  - +.gravatar.com
-  - +.schemastore.org
-  - +.r2.dev
-  - +.cloudflarestorage.com
-
-  # ===== Python / Rust / Dart / Go / Ruby / .NET 仓库 =====
   - +.pypi.org
   - +.pythonhosted.org
   - +.crates.io
@@ -63,14 +43,13 @@ payload:
 
   # ===== 容器镜像仓库 =====
   - +.docker.io
-  - +.docker.com
   - ghcr.io
   - gcr.io
   - +.gcr.io
   - quay.io
   - registry.k8s.io
 
-  # ===== IDE / 编辑器插件与安装包 =====
+  # ===== IDE / 编辑器 / 软件安装包与插件下载 =====
   - download.jetbrains.com
   - download-cdn.jetbrains.com
   - plugins.jetbrains.com
@@ -81,12 +60,13 @@ payload:
   - +.vscode-cdn.net
   - update.code.visualstudio.com
   - +.navicat.com
-  - +.static.microsoft
   - +.brew.sh
 
-  # ===== Linux 发行版与开源软件镜像 =====
+  # ===== Linux 发行版、对象存储与开源镜像 =====
   - dl-cdn.alpinelinux.org
   - +.ubuntu.com
   - +.debian.org
   - +.sourceforge.net
   - +.archive.org
+  - +.r2.dev
+  - +.cloudflarestorage.com
