@@ -35,6 +35,7 @@ payload:
   - DOMAIN-SUFFIX,yarnpkg.com
   - DOMAIN-SUFFIX,pypi.org
   - DOMAIN-SUFFIX,pythonhosted.org
+  - DOMAIN-SUFFIX,python.org
   - DOMAIN-SUFFIX,crates.io
   - DOMAIN-SUFFIX,pub.dev
   - DOMAIN-SUFFIX,nuget.org
@@ -59,6 +60,7 @@ payload:
   - DOMAIN-SUFFIX,vsassets.io
   - DOMAIN-SUFFIX,vscode-cdn.net
   - DOMAIN,update.code.visualstudio.com
+  - DOMAIN,cdn.winget.microsoft.com
   - DOMAIN-SUFFIX,navicat.com
   - DOMAIN-SUFFIX,brew.sh
 
